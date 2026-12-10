@@ -2,7 +2,7 @@
 
 **Backend Developer | Node.js, NestJS, Kafka | Microservices & Real-Time Systems**
 
-I'm a backend developer with 5+ years of experience building and scaling microservice-based systems with Node.js, NestJS, and PostgreSQL. At Voltgo, I work on the backend infrastructure behind an EV charging network, processing real-time telemetry from thousands of charging stations.
+I'm a backend developer with 5+ years of experience building and scaling microservice-based systems with Node.js, NestJS, and PostgreSQL. I currently work as a Software Developer at İmtek Mühendislik.
 
 I'm especially interested in event-driven architecture and building systems that stay fast and reliable under heavy traffic.
 
@@ -45,9 +45,8 @@ An event-driven e-commerce backend built with NestJS microservices. Services com
 
 ## 📌 Currently
 
-- Building EV charging infrastructure at Voltgo
+- Working as a Software Developer at İmtek Mühendislik
 - Working on my MSc thesis
-- Open to backend roles in Ankara or remote
 
 ## 📫 Connect
 
